@@ -1,5 +1,5 @@
 # ---------- BUILD STAGE ----------
-FROM node:lts-slim AS builder
+FROM node:26.15.0-alpine AS builder
 
 WORKDIR /app
 
@@ -16,7 +16,7 @@ COPY . .
 RUN npm run build
 
 # ---------- PRODUCTION STAGE ----------
-FROM node:lts-slim AS production
+FROM node:26.15.0-alpine AS production
 
 WORKDIR /app
 
