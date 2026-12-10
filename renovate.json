@@ -9,10 +9,19 @@
   "assignees": [
         "adhban0"
     ],
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "addLabels": ["security-test"]
+  },
   "packageRules": [
     {
       "matchManagers": ["github-actions"],
       "enabled": true
-    }]
+    },
+        {
+      "matchPackageNames": ["axios"],
+      "enabled": false
+    }
+    ]
 
 }
